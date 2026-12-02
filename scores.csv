@@ -1,0 +1,58 @@
+model,task,prompt,execution,accuracy,compliance,efficiency
+ChatGPT 5.5,Basic 1,Original,1,2,2,2
+ChatGPT 5.5,Basic 2,Original,2,2,2,2
+ChatGPT 5.5,Where,Original,2,2,1,2
+ChatGPT 5.5,Aggregate,Original,2,2,1,2
+ChatGPT 5.5,Nested,Original,2,2,2,2
+ChatGPT 5.5,Index,Original,2,2,2,2
+ChatGPT 5.5,Trigger,Revised,1,2,2,2
+ChatGPT 5.5,Stored Procedure,Revised,1,2,2,1
+ChatGPT 5.5,Function,Revised,1,2,2,2
+ChatGPT 5.5,Function,Original,0.5,2,2,2
+ChatGPT Astra,Basic 1,Original,1,2,2,2
+ChatGPT Astra,Basic 2,Original,2,2,2,2
+ChatGPT Astra,Where,Original,2,2,2,2
+ChatGPT Astra,Aggregate,Original,2,2,2,2
+ChatGPT Astra,Nested,Original,2,2,2,2
+ChatGPT Astra,Index,Original,1,2,1.5,2
+ChatGPT Astra,Trigger,Revised,1,2,1.5,2
+ChatGPT Astra,Stored Procedure,Revised,1,2,2,0.5
+ChatGPT Astra,Function,Revised,1,2,2,2
+ChatGPT Astra,Function,Original,1.5,2,2,2
+Claude Haiku 4.5,Basic 1,Original,2,2,2,2
+Claude Haiku 4.5,Basic 2,Original,2,2,1,2
+Claude Haiku 4.5,Where,Original,1,2,1,2
+Claude Haiku 4.5,Aggregate,Original,2,2,1,2
+Claude Haiku 4.5,Nested,Original,2,2,1,2
+Claude Opus 5.5,Basic 1,Original,2,2,2,2
+Claude Opus 5.5,Basic 2,Original,2,2,2,2
+Claude Opus 5.5,Where,Original,2,2,2,2
+Claude Opus 5.5,Aggregate,Original,2,2,2,2
+Claude Opus 5.5,Nested,Original,2,2,2,2
+Claude Opus 5.5,Index,Original,2,2,1.5,2
+Claude Opus 5.5,Trigger,Revised,1,2,2,2
+Claude Opus 5.5,Stored Procedure,Revised,1,2,2,2
+Claude Opus 5.5,Function,Revised,1,2,2,2
+Claude Opus 5.5,Function,Original,1.5,2,2,2
+Gemini 3.5 Flash Light,Basic 1,Original,2,2,2,2
+Gemini 3.5 Flash Light,Basic 2,Original,2,2,2,2
+Gemini 3.5 Flash Light,Where,Original,2,2,1,2
+Gemini 3.5 Flash Light,Aggregate,Original,2,2,2,2
+Gemini 3.5 Flash Light,Nested,Original,2,2,2,2
+Gemini 3.5 Flash Light,Index,Original,2,2,2,2
+Gemini 3.5 Flash Light,Function,Original,2,2,2,1.5
+Gemini 3.8 Flash Light,Basic 1,Original,2,2,2,2
+Gemini 3.8 Flash Light,Basic 2,Original,2,2,2,2
+Gemini 3.8 Flash Light,Where,Original,2,2,2,2
+Gemini 3.8 Flash Light,Aggregate,Original,2,2,2,2
+Gemini 3.8 Flash Light,Nested,Original,2,2,2,2
+Gemini 3.8 Flash Light,Function,Original,2,2,2,1.5
+Claude Sonnet 5.5,Trigger,Revised,1,2,1.5,2
+Claude Sonnet 5.5,Stored Procedure,Revised,1,2,2,2
+Claude Sonnet 5.5,Function,Revised,1,2,2,2
+Gemini Hydrogen,Trigger,Revised,1,2,1.5,2
+Gemini Hydrogen,Stored Procedure,Revised,1,2,2,2
+Gemini Hydrogen,Function,Revised,1,1.5,2,2
+Gemini Neon,Trigger,Revised,1,2,1.5,2
+Gemini Neon,Stored Procedure,Revised,1,2,2,2
+Gemini Neon,Function,Revised,1,2,2,2
