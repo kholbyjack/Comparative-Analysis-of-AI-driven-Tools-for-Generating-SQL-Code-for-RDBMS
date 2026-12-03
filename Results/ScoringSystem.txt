@@ -1,0 +1,7 @@
+
+Category/Score         |                          0                            | 0.5 |                         1                            | 1.5 |                                    2
+-----------------------+-------------------------------------------------------+-----+------------------------------------------------------+-----+-----------------------------------------------------------------------------
+Execution              | SQL cannot execute without significant corrections.   |  —  | SQL requires minor corrections to execute.           |  —  | SQL requires no corrections to execute.
+Accuracy               | SQL produces incorrect results.                       |  —  | SQL produces partially incorrect/incomplete results. |  —  | SQL produces complete and correct results.
+Requirement Compliance | SQL does not satisfy the requested task.              |  —  | SQL partially satisfies the requested task.          |  —  | SQL fully meets the requirements listed in the prompt.
+Efficiency             | SQL is majorly inefficient.                           |  —  | SQL contains identifiable inefficiencies.            |  —  | SQL uses a reasonable approach with no easily identifiable inefficiencies.
